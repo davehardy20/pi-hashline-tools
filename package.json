@@ -50,10 +50,10 @@
     }
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "^0.74.0",
-    "@earendil-works/pi-ai": "^0.74.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-ai": "1.10.0",
     "@types/node": "^24.7.2",
-    "typebox": "^1.1.24",
+    "typebox": "1.3.27",
     "typescript": "^5.9.3",
     "vitest": "4.1.12"
   },
@@ -61,5 +61,13 @@
     "extensions": [
       "./src/index.ts"
     ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "overrides": {
+    "@earendil-works/pi-coding-agent": {
+      "minimatch": "11.0.12"
+    }
   }
 }

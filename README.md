@@ -72,6 +72,11 @@ If commands appear twice, Pi may be loading both the package and the old local e
 
 ## Build and test
 
+Use Node.js 22.19.0 or newer and `npm ci` for the committed development graph.
+The coding-agent/AI SDK pair is qualified at 1.10.0 with typebox 1.3.27. A
+scoped minimatch override patches the SDK dependency path. Weekly proposals
+require normal CI/review and never merge automatically.
+
 ```bash
 npm run typecheck
 npm run build
